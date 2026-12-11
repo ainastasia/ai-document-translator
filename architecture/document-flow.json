@@ -1,0 +1,277 @@
+{
+  "scope": "Document-processing path in the final export, including post-delivery cleanup. Other chat replies and disabled branches omitted. Documentation only.",
+  "steps": [
+    {
+      "key": "step_1",
+      "label": "Receive Telegram update",
+      "node_type": "telegramTrigger"
+    },
+    {
+      "key": "step_2",
+      "label": "Route message",
+      "node_type": "switch"
+    },
+    {
+      "key": "step_3",
+      "label": "Download document from Telegram",
+      "node_type": "telegram"
+    },
+    {
+      "key": "step_4",
+      "label": "Route document request",
+      "node_type": "switch"
+    },
+    {
+      "key": "step_5",
+      "label": "Set target language",
+      "node_type": "code"
+    },
+    {
+      "key": "step_6",
+      "label": "Upload PDF",
+      "node_type": "httpRequest"
+    },
+    {
+      "key": "step_7",
+      "label": "Submit OCR",
+      "node_type": "httpRequest"
+    },
+    {
+      "key": "step_8",
+      "label": "Prepare polling input",
+      "node_type": "code"
+    },
+    {
+      "key": "step_9",
+      "label": "Wait before status check",
+      "node_type": "wait"
+    },
+    {
+      "key": "step_10",
+      "label": "Check OCR status",
+      "node_type": "httpRequest"
+    },
+    {
+      "key": "step_11",
+      "label": "Check completion",
+      "node_type": "if"
+    },
+    {
+      "key": "step_12",
+      "label": "Wait before retry",
+      "node_type": "wait"
+    },
+    {
+      "key": "step_13",
+      "label": "Wait before retrieval",
+      "node_type": "wait"
+    },
+    {
+      "key": "step_14",
+      "label": "Locate OCR output",
+      "node_type": "httpRequest"
+    },
+    {
+      "key": "step_15",
+      "label": "Retrieve OCR output",
+      "node_type": "httpRequest"
+    },
+    {
+      "key": "step_16",
+      "label": "Extract file content",
+      "node_type": "extractFromFile"
+    },
+    {
+      "key": "step_17",
+      "label": "Parse OCR text",
+      "node_type": "code"
+    },
+    {
+      "key": "step_18",
+      "label": "Split translation input",
+      "node_type": "code"
+    },
+    {
+      "key": "step_19",
+      "label": "Wait before translation",
+      "node_type": "wait"
+    },
+    {
+      "key": "step_20",
+      "label": "Translate chunks",
+      "node_type": "httpRequest"
+    },
+    {
+      "key": "step_21",
+      "label": "Assemble HTML",
+      "node_type": "code"
+    },
+    {
+      "key": "step_22",
+      "label": "Build Word-compatible file",
+      "node_type": "code"
+    },
+    {
+      "key": "step_23",
+      "label": "Send translated file",
+      "node_type": "telegram"
+    },
+    {
+      "key": "step_24",
+      "label": "Request source deletion",
+      "node_type": "httpRequest"
+    },
+    {
+      "key": "step_25",
+      "label": "List OCR outputs",
+      "node_type": "httpRequest"
+    },
+    {
+      "key": "step_26",
+      "label": "Split object list",
+      "node_type": "code"
+    },
+    {
+      "key": "step_27",
+      "label": "Request OCR object deletion",
+      "node_type": "httpRequest"
+    }
+  ],
+  "edges": [
+    {
+      "from": "step_13",
+      "output_index": 0,
+      "to": "step_14"
+    },
+    {
+      "from": "step_14",
+      "output_index": 0,
+      "to": "step_15"
+    },
+    {
+      "from": "step_7",
+      "output_index": 0,
+      "to": "step_8"
+    },
+    {
+      "from": "step_11",
+      "output_index": 0,
+      "to": "step_13"
+    },
+    {
+      "from": "step_11",
+      "output_index": 1,
+      "to": "step_12"
+    },
+    {
+      "from": "step_10",
+      "output_index": 0,
+      "to": "step_11"
+    },
+    {
+      "from": "step_12",
+      "output_index": 0,
+      "to": "step_9"
+    },
+    {
+      "from": "step_8",
+      "output_index": 0,
+      "to": "step_9"
+    },
+    {
+      "from": "step_9",
+      "output_index": 0,
+      "to": "step_10"
+    },
+    {
+      "from": "step_15",
+      "output_index": 0,
+      "to": "step_16"
+    },
+    {
+      "from": "step_16",
+      "output_index": 0,
+      "to": "step_17"
+    },
+    {
+      "from": "step_17",
+      "output_index": 0,
+      "to": "step_18"
+    },
+    {
+      "from": "step_4",
+      "output_index": 0,
+      "to": "step_5"
+    },
+    {
+      "from": "step_3",
+      "output_index": 0,
+      "to": "step_4"
+    },
+    {
+      "from": "step_2",
+      "output_index": 2,
+      "to": "step_3"
+    },
+    {
+      "from": "step_19",
+      "output_index": 0,
+      "to": "step_20"
+    },
+    {
+      "from": "step_18",
+      "output_index": 0,
+      "to": "step_19"
+    },
+    {
+      "from": "step_20",
+      "output_index": 0,
+      "to": "step_21"
+    },
+    {
+      "from": "step_22",
+      "output_index": 0,
+      "to": "step_23"
+    },
+    {
+      "from": "step_1",
+      "output_index": 0,
+      "to": "step_2"
+    },
+    {
+      "from": "step_5",
+      "output_index": 0,
+      "to": "step_6"
+    },
+    {
+      "from": "step_6",
+      "output_index": 0,
+      "to": "step_7"
+    },
+    {
+      "from": "step_24",
+      "output_index": 0,
+      "to": "step_25"
+    },
+    {
+      "from": "step_25",
+      "output_index": 0,
+      "to": "step_26"
+    },
+    {
+      "from": "step_26",
+      "output_index": 0,
+      "to": "step_27"
+    },
+    {
+      "from": "step_23",
+      "output_index": 0,
+      "to": "step_24"
+    },
+    {
+      "from": "step_21",
+      "output_index": 0,
+      "to": "step_22"
+    }
+  ]
+}

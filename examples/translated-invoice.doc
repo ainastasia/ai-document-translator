@@ -1,0 +1,200 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="ProgId" content="Word.Document">
+<meta name="Generator" content="Microsoft Word">
+<!--[if gte mso 9]>
+<xml>
+  <w:WordDocument>
+    <w:View>Print</w:View>
+    <w:Zoom>100</w:Zoom>
+    <w:DoNotOptimizeForBrowser/>
+  </w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+  /* Style Definitions */
+  @page Section1 {
+    size: 210mm 297mm;
+    mso-page-orientation: portrait;
+    margin: 2cm 2cm 2cm 2cm;
+  }
+  div.Section1 { page: Section1; }
+  body, div.Section1, p, td, th, li, h1, h2, h3 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    letter-spacing: normal;
+    color: #000;
+  }
+  h1 { font-size: 16pt; text-align: center; }
+  h2 { font-size: 14pt; }
+  h3 { font-size: 12pt; }
+  p { margin: 0 0 8pt 0; text-align: justify; }
+  table { width: 100%; border-collapse: collapse; margin: 12pt 0; }
+  th, td { border: 1px solid #000; padding: 6pt 8pt; vertical-align: top; }
+  th { font-weight: bold; }
+  td:first-child { width: 40%; }
+</style>
+</head>
+<body>
+<div class="Section1">
+
+<p>FICTIONAL DEMO - NOT A REAL INVOICE</p>
+
+<h1>СЧЕТ / ВЫПИСКА</h1>
+
+<p>
+<strong>Lumenberry Demo Workspace (вымышленный поставщик)</strong><br>
+Unit TEST - 04, 17 Imaginary Lane, Example City<br>
+Контакт: billing@example.invalid
+</p>
+
+<h2>ПЛАТЕЛЬЩИК</h2>
+<p>
+Demo Customer 027 (вымышленный)<br>
+Идентификатор клиента: DEMO - C027<br>
+Тарифный план: Flexible Workspace
+</p>
+
+<h2>ДЕТАЛИ СЧЕТА</h2>
+<table class="kv">
+  <tr>
+    <td>№ счета:</td>
+    <td>DEMO - INV - 082</td>
+  </tr>
+  <tr>
+    <td>Дата выставления:</td>
+    <td>08 декабря 2026 г.</td>
+  </tr>
+  <tr>
+    <td>Срок оплаты:</td>
+    <td>22 декабря 2026 г.</td>
+  </tr>
+  <tr>
+    <td>Валюта:</td>
+    <td>EUR</td>
+  </tr>
+</table>
+
+<h2>Позиции</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>№</th>
+      <th>Наименование</th>
+      <th>Кол-во</th>
+      <th>Ед. изм.</th>
+      <th>Цена за ед.</th>
+      <th>Сумма (EUR)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Подписка на гибкое рабочее место</td>
+      <td>1</td>
+      <td>месяц</td>
+      <td>240.00</td>
+      <td>240.00</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Аренда переговорной комнаты</td>
+      <td>3</td>
+      <td>час</td>
+      <td>35.00</td>
+      <td>105.00</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Пакет сканирования документов</td>
+      <td>2</td>
+      <td>пак.</td>
+      <td>18.50</td>
+      <td>37.00</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Шкафчик для безопасного хранения</td>
+      <td>1</td>
+      <td>месяц</td>
+      <td>24.00</td>
+      <td>24.00</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Гостевой пропуск</td>
+      <td>4</td>
+      <td>день</td>
+      <td>12.50</td>
+      <td>50.00</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Сеанс технической поддержки</td>
+      <td>2</td>
+      <td>час</td>
+      <td>45.00</td>
+      <td>90.00</td>
+    </tr>
+  </tbody>
+</table>
+
+<table class="kv">
+  <tr>
+    <td>Промежуточный итог</td>
+    <td>546.00</td>
+  </tr>
+  <tr>
+    <td>Демо-налог (10%)</td>
+    <td>54.60</td>
+  </tr>
+  <tr>
+    <td>Уплаченная сумма</td>
+    <td>(100.00)</td>
+  </tr>
+  <tr>
+    <td>Остаток к оплате</td>
+    <td>500.60</td>
+  </tr>
+</table>
+
+<h2>Инструкции по оплате (нефункциональные тестовые значения)</h2>
+<table class="kv">
+  <tr>
+    <td>Наименование банка</td>
+    <td>Fictional Demo Bank - не существует</td>
+  </tr>
+  <tr>
+    <td>Владелец счета</td>
+    <td>Lumenberry Demo Workspace</td>
+  </tr>
+  <tr>
+    <td>Номер счета</td>
+    <td>TEST - ACCOUNT - 0000</td>
+  </tr>
+  <tr>
+    <td>SWIFT / BIC</td>
+    <td>NOT - A - BIC</td>
+  </tr>
+  <tr>
+    <td>Назначение платежа</td>
+    <td>DEMO - INV - 082 / DEMO - C027</td>
+  </tr>
+</table>
+
+<p>
+Уполномоченное лицо: Demo Officer 01 (вымышленное)<br>
+Статус утверждения: ТОЛЬКО ДЛЯ ПРИМЕРА — без подписи и фактического разрешения на платеж
+</p>
+
+<p>Все организации, идентификаторы, адреса и платежные реквизиты являются синтетическими. Только для тестирования OCR.</p>
+
+
+
+</div>
+</body>
+</html>

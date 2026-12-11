@@ -1,0 +1,13 @@
+# Only reviewed case-study files may be staged by default.
+*
+!/.gitignore
+!/README.md
+!/examples/
+!/examples/sample-invoice.pdf
+!/examples/translated-invoice.doc
+
+!/architecture/
+!/architecture/document-flow.json
+!/architecture/ai-document-translator.preview.json
+!/demo/
+!/demo/invoice-walkthrough.mp4
